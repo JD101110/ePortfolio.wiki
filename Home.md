@@ -10,5 +10,7 @@ I graduated from Lafayette College in 2008 with a Bachelor of Arts in English wi
 
 Military Service
 
-Little did I know that I'd have to spend some time doing another job before being able to choose another profession. I spent three years as an Air Traffic Controller before making the switch to a Gas System Technician Electrician. By this time, the main reason I'd joined.
+Little did I know that I'd have to spend some time doing another job before being able to choose another profession. I spent three years as an Air Traffic Controller at FACSFAC Vacapes at Oceana NAS in Virginia Beach, VA before making the switch to a Gas System Technician Electrician. I spent three years Rota, Spain and another two in Yokosuka, Japan troubleshooting engines and electrical peripheral equipment. My final duty station was Great Lakes, IL where I became an instructor of electrical theory and micro-electronics to advanced sailors. It was around this time that I rediscovered my interest in information technology. During my search for a Skillbridge internship, I studied for the Security + exam and received the certification in February of 2022. 
+
+CMS Cybervets
 
