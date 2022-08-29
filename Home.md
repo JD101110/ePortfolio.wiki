@@ -1,9 +1,8 @@
 Welcome to my ePortfolio wiki!
 
-
 About Me
 
-I've been in the Navy for nearly 12 years and am currently transitioning to the civilian sector with an interest in cybersecurity, specifically policy and compliance. 
+I've been in the Navy for nearly 12 years and am currently transitioning to the civilian sector with an interest in cybersecurity, specifically policy and compliance. My skillsets are a bit of a mixed bag due to my background and interests, but I think that gives me an edge. All of my fields of learning are divergent however the common denominator remains my ability to grasp concepts quickly and to excel at them.
 
 Education
 
