@@ -1,4 +1,4 @@
-**Professional Summary **
+**Professional Summary**
 
 Insightful, results-driven and energetic professional with a history of solid leadership and accomplishments in all fields worked. Well-versed in critical thinking and attention to detail with expertise in electro-mechanical engineering and microelectronic fundamentals. Able to thrive in fast-paced and challenging environments where technical accuracy and efficiency matter.
 
